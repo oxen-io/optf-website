@@ -89,15 +89,6 @@ const NAV_ITEMS: NavList = {
     bgColor: 0,
     mobile: true,
   },
-  Donations: {
-    name: 'Donations',
-    href: '/donations',
-    alt: 'go to donations',
-    target: '_self',
-    rel: 'noopener noreferrer',
-    bgColor: 0,
-    mobile: true,
-  },
   About: {
     name: 'About',
     href: '/about-optf',
