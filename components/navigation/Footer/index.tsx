@@ -52,14 +52,6 @@ const renderFooter = (
       {(isSmall || isMedium) && renderSocials}
       <div className={classNames('flex w-full', 'lg:block ')}>
         <div className={classNames('flex flex-col w-full mb-4')}>
-          <Link href="/donations">
-            <a
-              className={classNames(linkClasses, 'sm:hidden xl:block')}
-              rel="noopener noreferrer"
-            >
-              Donate now
-            </a>
-          </Link>
           <Link href="/privacy-policy/">
             <a className={linkClasses} rel="noopener noreferrer">
               Privacy policy
